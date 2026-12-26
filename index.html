@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="fr"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TaskFlow | Ma To-Do List</title><link rel="stylesheet" href="style.css"><script src="script.js" defer></script>
+</head><body>
+<main class="app">
+<header><a class="logo" href="#">Task<span>Flow</span><i>.</i></a><span id="today"></span></header>
+<section class="intro"><p class="eyebrow">ORGANISEZ VOTRE JOURNÉE</p><h1>Mes tâches<span>.</span></h1><p>Une petite étape à la fois. Ajoutez vos tâches et avancez à votre rythme.</p></section>
+<section class="panel">
+<form id="task-form"><label class="sr-only" for="task-input">Nouvelle tâche</label><input id="task-input" maxlength="120" placeholder="Quelle est votre prochaine tâche ?" autocomplete="off"><button class="add" type="submit">＋ Ajouter</button></form>
+<p class="error" id="input-error" role="alert"></p>
+<div class="stats"><div><b id="remaining-count">0</b><span>à faire</span></div><div><b id="completed-count">0</b><span>terminée(s)</span></div><div><b id="total-count">0</b><span>au total</span></div></div>
+<div class="list-heading"><h2>Ma liste</h2><button id="clear-completed" class="clear" type="button">Effacer les terminées</button></div>
+<div class="filters"><button class="filter active" data-filter="all">Toutes</button><button class="filter" data-filter="active">Actives</button><button class="filter" data-filter="completed">Terminées</button></div>
+<ul id="task-list" aria-live="polite"></ul>
+<div id="empty-state" class="empty"><div class="empty-icon">✓</div><h3>Aucune tâche pour le moment</h3><p>Ajoutez votre première tâche pour commencer.</p></div>
+<p class="note">🔒 Vos tâches sont sauvegardées automatiquement dans ce navigateur.</p>
+</section><footer>Fait avec soin · TaskFlow <span id="year"></span></footer>
+</main>
+<template id="task-template"><li class="task"><label class="check"><input type="checkbox" class="complete-checkbox"><span></span></label><span class="task-text"></span><div class="actions"><button class="edit" type="button" aria-label="Modifier" title="Modifier">✎</button><button class="delete" type="button" aria-label="Supprimer" title="Supprimer">×</button></div></li></template>
+</body></html>
